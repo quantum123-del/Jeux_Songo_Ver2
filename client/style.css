@@ -1,0 +1,9 @@
+/* Reuse styles from previous project, simplified */
+:root{--panel:#fff;--accent:#6b4f3f;--border:#c0b8a8}
+body{font-family:Segoe UI,Arial;margin:0;padding:18px;background:#f6f3ed}
+.app-shell{max-width:900px;margin:0 auto}
+.board-row{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.pit{min-height:80px;padding:12px;border-radius:12px;background:#fff;border:1px solid var(--border);display:grid;place-items:center;cursor:pointer}
+.pit.disabled{opacity:.5;cursor:not-allowed}
+.pit.active{outline:3px solid rgba(107,79,63,.12)}
+.score-box{display:flex;justify-content:space-between;margin-bottom:8px}

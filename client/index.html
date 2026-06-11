@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Songo - Réseau (client)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Songo - Client réseau</h1>
+      <p>Ouvre cette page pour chaque joueur sur sa machine (ajoute ?player=south ou ?player=north)</p>
+    </header>
+    <section class="info-panel">
+      <div class="score-box">
+        <div><span class="player-label north-label">Nord</span><strong id="north-score">0</strong></div>
+        <div><span class="player-label south-label">Sud</span><strong id="south-score">0</strong></div>
+      </div>
+      <div class="status-panel">
+        <p>Joueur : <strong id="player-name"></strong></p>
+        <p>Joueur actif : <strong id="current-player"></strong></p>
+        <p id="message">Connecté au serveur local.</p>
+      </div>
+      <button id="reset">Nouvelle partie</button>
+    </section>
+
+    <section class="board-panel">
+      <div class="row-label">Nord</div>
+      <div id="north-row" class="board-row"></div>
+      <div class="row-label">Sud</div>
+      <div id="south-row" class="board-row"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
