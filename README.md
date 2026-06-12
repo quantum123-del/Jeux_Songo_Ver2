@@ -48,6 +48,10 @@ PORT=3001 OPPONENT_URL=http://localhost:3000 node server.js
    - `https://<songo-sud>.onrender.com/?player=south`
    - `https://<songo-nord>.onrender.com/?player=north`
 
+### URLs de déploiement final
+- Joueur Sud : https://songo-sud.onrender.com/?player=south
+- Joueur Nord : https://songo-nord.onrender.com/?player=north
+
 Notes :
 - Le serveur applique localement le coup reçu via `/move` puis notifie l'adversaire en POST `/sync`.
 - Le client utilise polling AJAX (`/state`) pour récupérer l'état toutes les secondes.
